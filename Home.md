@@ -149,6 +149,7 @@ void parseData() {      // split the data into its parts
 <img src="https://github.com/user-attachments/assets/bc506da7-39bf-4997-baee-f9da96e74fc1" width="500" height="500">
 
 **Figure 9**
+<img src="https://github.com/user-attachments/assets/83685021-381a-46f0-8437-644818f52882" width="900" height="500">
 
 
 # Discussion
