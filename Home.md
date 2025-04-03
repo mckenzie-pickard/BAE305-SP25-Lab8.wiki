@@ -65,7 +65,7 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 
 **Figure 3**
 
-<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab8/blob/main/App%20screenshot.png" width="400" height="600">
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab8/blob/main/App%20screenshot.png" width="400" height="700">
 
 # Discussion
 ### Part 1 – Assemble and test your robot
