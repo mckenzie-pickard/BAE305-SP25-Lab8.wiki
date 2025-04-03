@@ -48,12 +48,7 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 # Discussion
 ### Part 1 – Assemble and test your robot
 
-In Lab 6 we found out what was the minimum speed that will move the motors. What is the minimum speed that will move the complete car?
-
-### Part 2 – Develop the App
-
-### Part 3 – Wireless Remote
-
+What is the minimum speed that will move the complete car? We found this speed to be approximately 75. This is just enough for the car to progress forward without any assistance.
 
 # Conclusion
 
