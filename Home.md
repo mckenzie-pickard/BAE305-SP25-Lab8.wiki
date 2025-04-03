@@ -73,15 +73,27 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 
 <img src="https://github.com/user-attachments/assets/281bbf64-90d1-4533-a456-ad822e0faee3" width="700" height="500">
 
-**Figure 2**
-
-<img src="https://github.com/user-attachments/assets/a0b00331-2dcb-4e2d-b4ed-b1829b9f7eb4" width="500" height="400">
-
-**Figure 3: User Interface Screen**
+**Figure 2: User Interface Screen**
 
 <img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab8/blob/main/App%20screenshot.png" width="400" height="700">
 
-**Figure 4**
+**Figure 3: Assembled Code Blocks**
+
+<img src="https://github.com/user-attachments/assets/a0b00331-2dcb-4e2d-b4ed-b1829b9f7eb4" width="500" height="400">
+
+**Figure 4: Assembled Code Blocks**
+<img src="https://github.com/user-attachments/assets/bc506da7-39bf-4997-baee-f9da96e74fc1" width="500" height="500">
+
+**Figure 5: Assembled Code Blocks**
+<img src="https://github.com/user-attachments/assets/83685021-381a-46f0-8437-644818f52882" width="900" height="500">
+
+**Figure 6: Assembled Code Blocks**
+<img src="https://github.com/user-attachments/assets/afe65203-871a-4dfd-b069-a156641ef11e" width="500" height="500">
+
+**Figure 7: Assembled Code Blocks**
+<img src="https://github.com/user-attachments/assets/7689b187-bf61-4b24-aa13-2aabdb3ef622" width="650" height="500">
+
+**Figure 8**
 ~~~~
 #include <SoftwareSerial.h>
 
@@ -97,13 +109,13 @@ char botDir[1];         // char type variable for the direction of the robot
 int botSpeed = 0;           //stores the speed of the whole robot
 boolean newData = false;
 ~~~~
-**Figure 5**
+**Figure 9**
 ~~~~
 void setup()
 {
   mySerial.begin(9600);       //Default Baud Rate for software serial communications
 ~~~~
-**Figure 6**
+**Figure 10**
 ~~~~
  recvWithEndMarker();
   if (newData == true)
@@ -117,7 +129,7 @@ void setup()
    
   }
 ~~~~
-**Figure 7**
+**Figure 11**
 ~~~~
 /********************************************************************************/
 void recvWithEndMarker() {
@@ -157,20 +169,6 @@ void parseData() {      // split the data into its parts
     botSpeed = atoi(strtokIndx);     // convert this part to an integer
 }
 ~~~~
-
-**Figure 8**
-<img src="https://github.com/user-attachments/assets/bc506da7-39bf-4997-baee-f9da96e74fc1" width="500" height="500">
-
-**Figure 9**
-<img src="https://github.com/user-attachments/assets/83685021-381a-46f0-8437-644818f52882" width="900" height="500">
-
-**Figure 10**
-<img src="https://github.com/user-attachments/assets/afe65203-871a-4dfd-b069-a156641ef11e" width="500" height="500">
-
-**Figure 11**
-<img src="https://github.com/user-attachments/assets/7689b187-bf61-4b24-aa13-2aabdb3ef622" width="650" height="500">
-
-
 
 # Discussion
 ### Part 1 – Assemble and test your robot
