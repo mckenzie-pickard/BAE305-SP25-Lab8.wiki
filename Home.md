@@ -23,6 +23,10 @@ Welcome to the BAE305-SP25-Lab8 wiki!
 
 # Results
 
+**Figure 1**
+
+<img src=" " width="700" height="500">
+
 # Discussion
 ### Part 1 – Assemble and test your robot
 
