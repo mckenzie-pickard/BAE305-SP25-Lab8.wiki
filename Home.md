@@ -156,6 +156,7 @@ void parseData() {      // split the data into its parts
 ### Part 1 – Assemble and test your robot
 
 **What is the minimum speed that will move the complete car?**
+
 We found this speed to be approximately 75. This is just enough for the car to progress forward without any assistance.
 
 # Conclusion
