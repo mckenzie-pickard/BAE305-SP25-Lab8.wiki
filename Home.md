@@ -19,12 +19,19 @@ Welcome to the BAE305-SP25-Lab8 wiki!
 # Assembly Procedure
 * 
 
-## Test Equipment
-
 ## Test Procedures
 
 # Results
 
 # Discussion
+### Part 1 – Assemble and test your robot
+
+In Lab 6 we found out what was the minimum speed that will move the motors. What is the minimum speed that will move the complete car?
+
+### Part 2 – Develop the App
+
+### Part 3 – Wireless Remote
+
 
 # Conclusion
+
