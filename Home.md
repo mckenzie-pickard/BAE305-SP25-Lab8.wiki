@@ -59,6 +59,11 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 
 <img src="https://github.com/user-attachments/assets/281bbf64-90d1-4533-a456-ad822e0faee3" width="700" height="500">
 
+**Figure 2**
+
+<img src="https://github.com/user-attachments/assets/a0b00331-2dcb-4e2d-b4ed-b1829b9f7eb4" width="500" height="400">
+
+
 # Discussion
 ### Part 1 – Assemble and test your robot
 
