@@ -51,6 +51,7 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 ### Part 3 - Wireless Remote
 
 
+
 ## Test Procedures
 
 # Results
@@ -66,6 +67,83 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 **Figure 3: User Interface Screen**
 
 <img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab8/blob/main/App%20screenshot.png" width="400" height="700">
+
+**Figure 4**
+~~~~
+#include <SoftwareSerial.h>
+
+SoftwareSerial mySerial(2, 3); // HC-05 Tx connected to Arduino #2 & HC-05 Rx to Arduino #3
+
+const byte numChars = 6;       
+char receivedChars[numChars];  // an array to store the received data
+char tempChars[numChars];
+
+char botDir[1];         // char type variable for the direction of the robot
+//                         botDirection[0] = 'f' (forward), 'b' (backwards)
+//                         'r' (right), 'l' (left), 's' (stop)
+int botSpeed = 0;           //stores the speed of the whole robot
+boolean newData = false;
+~~~~
+**Figure 5**
+~~~~
+void setup()
+{
+  mySerial.begin(9600);       //Default Baud Rate for software serial communications
+~~~~
+**Figure 6**
+~~~~
+ recvWithEndMarker();
+  if (newData == true)
+  {
+    strcpy(tempChars, receivedChars);
+    parseData();
+    motorSpeed = botSpeed;
+    newData = false;
+    Serial.println(botDir[0]);
+    Serial.println(motorSpeed);
+   
+  }
+~~~~
+**Figure 7**
+~~~~
+/********************************************************************************/
+void recvWithEndMarker() {
+    static byte ndx = 0;
+    char endMarker = '\n';
+    char rc;
+    while (mySerial.available() > 0 && newData == false)
+    {
+      rc = mySerial.read();
+
+      if (rc != endMarker)
+      {
+        receivedChars[ndx] = rc;
+        ndx++;
+        if (ndx >= numChars)
+        {
+          ndx = numChars - 1;
+        }
+      }
+      else
+      {
+        receivedChars[ndx] = '\0'; // terminate the string
+        ndx = 0;
+        newData = true;
+      }
+    }
+}
+/*****************************************************************************************/
+void parseData() {      // split the data into its parts
+
+    char * strtokIndx; // this is used by strtok() as an index
+
+    strtokIndx = strtok(tempChars," ");      // get the first part - the string
+    strcpy(botDir, strtokIndx); // copy it to messageFromPC
+ 
+    strtokIndx = strtok(NULL, " "); // this continues where the previous call left off
+    botSpeed = atoi(strtokIndx);     // convert this part to an integer
+}
+~~~~
 
 # Discussion
 ### Part 1 – Assemble and test your robot
