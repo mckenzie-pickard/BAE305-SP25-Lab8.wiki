@@ -69,7 +69,7 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 
 # Results
 
-**Figure 1: Robot Schematic**
+**Figure 1: Robot Wiring Schematic**
 
 <img src="https://github.com/user-attachments/assets/281bbf64-90d1-4533-a456-ad822e0faee3" width="700" height="500">
 
@@ -93,7 +93,7 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 
 <img src="https://github.com/user-attachments/assets/afe65203-871a-4dfd-b069-a156641ef11e" width="500" height="500">
 
-**Figure 7: Assembled Code Blocks**
+**Figure 7: Robot Wiring Schematic with Bluetooth Control Added**
 
 <img src="https://github.com/user-attachments/assets/7689b187-bf61-4b24-aa13-2aabdb3ef622" width="650" height="500">
 
