@@ -67,8 +67,6 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 * For each of the buttons, replace the “call serialobject.WriteSerial” block with a “call BluetoothClient.SendText” block as shown in **Figure 9**. Make sure to include the new line command “/n” as it is used by the Arduino code to identify the end of the sent command. The global variable Speed is used to store the bot speed value, you can use your variable name or not use a variable. 
 
 
-## Test Procedures
-
 # Results
 
 **Figure 1: Robot Schematic**
