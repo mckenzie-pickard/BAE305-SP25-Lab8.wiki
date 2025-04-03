@@ -19,6 +19,7 @@ Students assembled and tested the robot, which included motors, a motor driver, 
    * Battery Pack
    * Binder clip
 * 4 AA Batteries
+* Resistors (1kΩ and 2kΩ)
 * Scissors
 * A cable/adaptor to connect the smartphone to the RedBoard.
 * An HC-05 Bluetooth UART Module
