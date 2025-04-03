@@ -10,22 +10,36 @@ Welcome to the BAE305-SP25-Lab8 wiki!
    * RedBoard
    * Ultrasonic Sensor
    * Two Motors
+   * 2 Wheels
    * Motor Driver
+   * Velcro 
+   * Battery Pack
+   * Binder clip
+* 4 AA Batteries
+* Scissors
 * A cable/adaptor to connect the smartphone to the RedBoard.
 * An HC-05 Bluetooth UART Module
 * A Computer running Arduino IDE, and Chrome Browser.
 * A smartphone running an Android OS with the MIT AI2 Companion app installed
 
 # Assembly Procedure
-* 
+
+### Part 1 - Assemble and test your robot
+* Use **Figure 1** as reference to build the robot. 
+* Use the scissors to cut the Velcro into 3 pieces. 2 of them to stick the motors to the underside of the board, and 1 of them for the battery pack underneath the board as well. Format it as if you were building a car. 
+* Using the code from Lab 6, double check that the robot is able to move forward, backward, right, and left according to the commands sent via serial communications. 
+* Add the AA batteries to the battery pack and put the binder clip on the front of the robot. This would be the end closer to the Ultrasonic Sensor. Make sure that the battery pack on the bottom of the robot doesn't touch the floor when the binder clip is installed. 
+
+### Part 2 - Develop the App
+
 
 ## Test Procedures
 
 # Results
 
-**Figure 1**
+**Figure 1: Robot Schematic**
 
-<img src=" " width="700" height="500">
+<img src="https://github.com/user-attachments/assets/281bbf64-90d1-4533-a456-ad822e0faee3" width="700" height="500">
 
 # Discussion
 ### Part 1 – Assemble and test your robot
