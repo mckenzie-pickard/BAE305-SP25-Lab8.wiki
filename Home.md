@@ -27,6 +27,7 @@ Welcome to the BAE305-SP25-Lab8 wiki!
 ### Part 1 - Assemble and test your robot
 * Use **Figure 1** as reference to build the robot. 
 * Use the scissors to cut the Velcro into 3 pieces. 2 of them to stick the motors to the underside of the board, and 1 of them for the battery pack underneath the board as well. Format it as if you were building a car. 
+* Connect the robot to your computer in Arduino IDE.
 * Using the code from Lab 6, double check that the robot is able to move forward, backward, right, and left according to the commands sent via serial communications. 
 * Add the AA batteries to the battery pack and put the binder clip on the front of the robot. This would be the end closer to the Ultrasonic Sensor. Make sure that the battery pack on the bottom of the robot doesn't touch the floor when the binder clip is installed. 
 
