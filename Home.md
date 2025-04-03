@@ -49,7 +49,20 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 * Once finished, click Build>Android App. (apk) and use the QR code to install it on your phone to test it. You will have to use the adapter and the regular Arduino cable to connect your phone to the RedBoard. Connect the battery pack as well and test the app.
 
 ### Part 3 - Wireless Remote
-
+* In this part, we are trying to connect the Android Cell Phone to the robot using Bluetooth serial communications. 
+* Use **Figure 3** to input the HC-05 module, the 1kΩ -2kΩ  voltage divider.
+* Open Arduino IDE and pull up your robot code from Lab 6. 
+* Input **Figure 4** at the beginning of your sketch, before the setup function. 
+* Input **Figure 5** inside the setup function. 
+* Replace the line if (Serial.available ()> 0) conditional with **Figure 6** inside the loop function.
+* Add in **Figure 7** at the very end of the sketch. 
+* In the App Inventor 3, save a copy of the previous app, give it a description. 
+* In the designer environment, add BluetoothClient from the Connectivity section. In the User Interface section, add a ListPicker object. 
+* In the User Interface section, add a Label object. 
+* Download the GetApiLevel file. In the Extension section, click the link Import Extension and import the file. Add the GetApiLevel object. 
+* Add TinyDB object from the Storage section. 
+* In the Blocks environment, add the blocks from **Figure 8**. BluetoothPicker is the ListPicker and StatusLabel is the label added for the Bluetooth control. 
+* For each of the buttons, replace the “call serialobject.WriteSerial” block with a “call BluetoothClient.SendText” block as shown in **Figure 9**. Make sure to include the new line command “/n” as it is used by the Arduino code to identify the end of the sent command. The global variable Speed is used to store the bot speed value, you can use your variable name or not use a variable. 
 
 
 ## Test Procedures
