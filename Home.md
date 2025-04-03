@@ -164,6 +164,10 @@ void parseData() {      // split the data into its parts
 **Figure 9**
 <img src="https://github.com/user-attachments/assets/83685021-381a-46f0-8437-644818f52882" width="900" height="500">
 
+**Figure 10**
+<img src="https://github.com/user-attachments/assets/afe65203-871a-4dfd-b069-a156641ef11e" width="500" height="500">
+
+
 
 # Discussion
 ### Part 1 – Assemble and test your robot
