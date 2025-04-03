@@ -38,7 +38,7 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 ### Part 2 - Develop the App
 * Log into App Inventor 2 Web-based tool and open a new project 
 * In the Designer environment insert one button to initialize the serial communication. Then, insert a label to display any communication strongly received from the Arduino. 
-* Add in 4 more buttons labeled forward, backward, right, left. Add in a slider function as well, this will be used to control the speed. 
+* Add in 5 more buttons labeled forward, backward, right, left, and stop. Add in a slider function as well, this will be used to control the speed. 
 * You are able to change the format of the buttons if you want to under the Layout tab on the left hand side. On the right side, click on the slider tab and change the width from Automatic to Fill Parent. When using the App later, this makes it easier to change the speed on the slider as it is bigger.
 * In the Connectivity Section, add in a serial component. In the Sensors Section, add in a clock component. If done correctly, you should see it underneath the phone under “Non-visible components”.
 * Switch to the Blocks environment. Label the first button Open_Ser, Serial1 for the serial component, and ReadFromArduino for the clock. To do this, click on the component and click Rename on the left hand side. 
