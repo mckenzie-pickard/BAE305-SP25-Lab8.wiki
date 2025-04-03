@@ -155,7 +155,8 @@ void parseData() {      // split the data into its parts
 # Discussion
 ### Part 1 – Assemble and test your robot
 
-What is the minimum speed that will move the complete car? We found this speed to be approximately 75. This is just enough for the car to progress forward without any assistance.
+**What is the minimum speed that will move the complete car?**
+We found this speed to be approximately 75. This is just enough for the car to progress forward without any assistance.
 
 # Conclusion
 In this lab, we gain practical experience in developing a simple app using the MIT App Inventro 2 website to create a remote control car. Through this process, our team learned about basic app design, integrating buttons, and serial communication needed to remotely control the robotic car. We were able to see the interaction between software and hardware. Our app contains features that allow the user to move the car and adjust speed settings. We initially sent commands through the Arduino Serial Monitor, but with the addition of Bluetooth, we are able to control the car via an android cell phone.
