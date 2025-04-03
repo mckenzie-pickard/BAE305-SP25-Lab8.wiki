@@ -82,18 +82,22 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 <img src="https://github.com/user-attachments/assets/a0b00331-2dcb-4e2d-b4ed-b1829b9f7eb4" width="500" height="400">
 
 **Figure 4: Assembled Code Blocks**
+
 <img src="https://github.com/user-attachments/assets/bc506da7-39bf-4997-baee-f9da96e74fc1" width="500" height="500">
 
 **Figure 5: Assembled Code Blocks**
+
 <img src="https://github.com/user-attachments/assets/83685021-381a-46f0-8437-644818f52882" width="900" height="500">
 
 **Figure 6: Assembled Code Blocks**
+
 <img src="https://github.com/user-attachments/assets/afe65203-871a-4dfd-b069-a156641ef11e" width="500" height="500">
 
 **Figure 7: Assembled Code Blocks**
+
 <img src="https://github.com/user-attachments/assets/7689b187-bf61-4b24-aa13-2aabdb3ef622" width="650" height="500">
 
-**Figure 8**
+**Figure 8: Arduino IDE code**
 ~~~~
 #include <SoftwareSerial.h>
 
@@ -109,13 +113,13 @@ char botDir[1];         // char type variable for the direction of the robot
 int botSpeed = 0;           //stores the speed of the whole robot
 boolean newData = false;
 ~~~~
-**Figure 9**
+**Figure 9: Arduino IDE code**
 ~~~~
 void setup()
 {
   mySerial.begin(9600);       //Default Baud Rate for software serial communications
 ~~~~
-**Figure 10**
+**Figure 10: Arduino IDE code**
 ~~~~
  recvWithEndMarker();
   if (newData == true)
@@ -129,7 +133,7 @@ void setup()
    
   }
 ~~~~
-**Figure 11**
+**Figure 11: Arduino IDE code**
 ~~~~
 /********************************************************************************/
 void recvWithEndMarker() {
