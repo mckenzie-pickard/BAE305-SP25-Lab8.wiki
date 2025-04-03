@@ -51,7 +51,7 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 
 ### Part 3 - Wireless Remote
 * In this part, we are trying to connect the Android Cell Phone to the robot using Bluetooth serial communications. 
-* Use **Figure 3** to input the HC-05 module, the 1kΩ -2kΩ  voltage divider.
+* Use **Figure 11** to input the HC-05 module, the 1kΩ -2kΩ  voltage divider.
 * Open Arduino IDE and pull up your robot code from Lab 6. 
 * Input **Figure 4** at the beginning of your sketch, before the setup function. 
 * Input **Figure 5** inside the setup function. 
@@ -167,6 +167,9 @@ void parseData() {      // split the data into its parts
 
 **Figure 10**
 <img src="https://github.com/user-attachments/assets/afe65203-871a-4dfd-b069-a156641ef11e" width="500" height="500">
+
+**Figure 11**
+<img src="https://github.com/user-attachments/assets/7689b187-bf61-4b24-aa13-2aabdb3ef622" width="650" height="500">
 
 
 
