@@ -4,6 +4,9 @@ Welcome to the BAE305-SP25-Lab8 wiki!
 * By: McKenzie Pickard and Philip Caldbeck
 * 2 April 2025
 # Summary
+The goal of this lab was to develop a mobile application to remotely control a SparkFun Robot Car using Bluetooth Classic communication. Using MIT App Inventor, students learned a streamlined approach to app development, integrating hardware and software to create a functional remote control system.
+
+Students assembled and tested the robot, which included motors, a motor driver, and a microcontroller. They then designed a mobile app to control movement via serial communication and later enhanced it for wireless Bluetooth Classic control. The app used simple single-character commands, such as 'F' for forward and 'B' for backward, to send instructions from an Android smartphone to the robot. The final result was a fully functional app that demonstrated key concepts in embedded systems, mobile programming, and wireless communication, while also building problem-solving and technical skills.
 
 ## Materials
 * SparkFun Inventor's Kit:
