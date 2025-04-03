@@ -46,6 +46,7 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 * Each block is color coded so that it matches with the tabs on the left, so it makes it easier to find each of them when following along with the figures. Some of the blocks such as “set Serial1 . BaudRate” are going to be under their components. The one previously mentioned is under Screen1, slider1 tab. 
 * CommStatus and LabelDataArduino should be a label on the designer part of the app. 
 * Use the block “call serialObject. WriteSerial.data” and a regular text block to send the commands to the RedBoard. 
+* Use **Figure 10** as reference for the commands for each of the buttons. 
 * Once finished, click Build>Android App. (apk) and use the QR code to install it on your phone to test it. You will have to use the adapter and the regular Arduino cable to connect your phone to the RedBoard. Connect the battery pack as well and test the app.
 
 ### Part 3 - Wireless Remote
