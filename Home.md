@@ -44,6 +44,7 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 * Switch to the Blocks environment. Label the first button Open_Ser, Serial1 for the serial component, and ReadFromArduino for the clock. To do this, click on the component and click Rename on the left hand side. 
 * Using **Figure 2**, add in the blocks to establish the communications after pressing the serial communication button. 
 * Each block is color coded so that it matches with the tabs on the left, so it makes it easier to find each of them when following along with the figures. Some of the blocks such as “set Serial1 . BaudRate” are going to be under their components. The one previously mentioned is under Screen1, slider1 tab. 
+* CommStatus and LabelDataArduino should be a label on the designer part of the app. 
 * Use the block “call serialObject. WriteSerial.data” and a regular text block to send the commands to the RedBoard. 
 * Once finished, click Build>Android App. (apk) and use the QR code to install it on your phone to test it. You will have to use the adapter and the regular Arduino cable to connect your phone to the RedBoard. Connect the battery pack as well and test the app.
 
