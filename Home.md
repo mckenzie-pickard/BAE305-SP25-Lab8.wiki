@@ -36,6 +36,18 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 * Add the AA batteries to the battery pack and put the binder clip on the front of the robot. This would be the end closer to the Ultrasonic Sensor. Make sure that the battery pack on the bottom of the robot doesn't touch the floor when the binder clip is installed. 
 
 ### Part 2 - Develop the App
+* Log into App Inventor 2 Web-based tool and open a new project 
+* In the Designer environment insert one button to initialize the serial communication. Then, insert a label to display any communication strongly received from the Arduino. 
+* Add in 4 more buttons labeled forward, backward, right, left. Add in a slider function as well, this will be used to control the speed. 
+* You are able to change the format of the buttons if you want to under the Layout tab on the left hand side. On the right side, click on the slider tab and change the width from Automatic to Fill Parent. When using the App later, this makes it easier to change the speed on the slider as it is bigger.
+* In the Connectivity Section, add in a serial component. In the Sensors Section, add in a clock component. If done correctly, you should see it underneath the phone under “Non-visible components”.
+* Switch to the Blocks environment. Label the first button Open_Serial, Serial1 for the serial component, and ReadFromArduino for the clock. To do this, click on the component and click Rename on the left hand side. 
+* Using **Figure 2**, add in the blocks to establish the communications after pressing the serial communication button. 
+* Each block is color coded so that it matches with the tabs on the left, so it makes it easier to find each of them when following along with the figures. Some of the blocks such as “set Serial1 . BaudRate” are going to be under their components. The one previously mentioned is under Screen1, slider1 tab. 
+* Use the block “call serialObject. WriteSerial.data” and a regular text block to send the commands to the RedBoard. 
+* Once finished, click Build>Android App. (apk) and use the QR code to install it on your phone to test it. You will have to use the adapter and the regular Arduino cable to connect your phone to the RedBoard. Connect the battery pack as well and test the app.
+
+### Part 3 - Wireless Remote
 
 
 ## Test Procedures
