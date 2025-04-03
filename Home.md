@@ -48,6 +48,7 @@ Students assembled and tested the robot, which included motors, a motor driver, 
 * Use the block “call serialObject. WriteSerial.data” and a regular text block to send the commands to the RedBoard. 
 * Use **Figure 10** as reference for the commands for each of the buttons. 
 * Once finished, click Build>Android App. (apk) and use the QR code to install it on your phone to test it. You will have to use the adapter and the regular Arduino cable to connect your phone to the RedBoard. Connect the battery pack as well and test the app.
+* Use **Figure 3** as reference for what the app should look like overall in the Designer part.
 
 ### Part 3 - Wireless Remote
 * In this part, we are trying to connect the Android Cell Phone to the robot using Bluetooth serial communications. 
